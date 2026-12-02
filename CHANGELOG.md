@@ -2,7 +2,7 @@
 
 All notable changes to `pipe/request`.
 
-## Unreleased (planned 0.1.0)
+## v0.1.0 — 2026-12-02
 
 ### Breaking
 - The request is a snapshot: `Request::fromGlobals()` / `getInstance()` read the superglobals once instead of on every call.
